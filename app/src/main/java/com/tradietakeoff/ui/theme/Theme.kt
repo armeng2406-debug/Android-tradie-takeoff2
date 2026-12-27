@@ -10,38 +10,62 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.tradietakeoff.R
 
 object TradieColors {
-    val Background = Color(0xFF0A0B0C)
-    val Card = Color(0xFF141618)
-    val Secondary = Color(0xFF1C1E20)
-    val Muted = Color(0xFF202225)
-    val Foreground = Color(0xFFF5F0E5)
-    val MutedForeground = Color(0xFFA9A398)
-    val Primary = Color(0xFFD9AD52)
-    val PrimaryBright = Color(0xFFE4B95D)
-    val PrimaryForeground = Color(0xFF0A0B0C)
-    val PrimaryWash = Color(0xFF2B2417)
-    val Accent = Color(0xFF26362F)
-    val AccentForeground = Color(0xFFD5E6D7)
-    val Destructive = Color(0xFFC86054)
+    // Warm Obsidian & Champagne Gold (matching editorial showcase)
+    val Background = Color(0xFF0B0A08)
+    val Card = Color(0xFF14120E)
+    val Secondary = Color(0xFF1B1914)
+    val Muted = Color(0xFF23201A)
+    val Foreground = Color(0xFFF6F1E7)
+    val MutedForeground = Color(0xFFB1A898)
+
+    val Primary = Color(0xFFE5CFA5)          // Warm champagne gold
+    val PrimaryBright = Color(0xFFF0DFBC)
+    val PrimaryDeep = Color(0xFFC5A263)      // Rich brass accent
+    val PrimaryForeground = Color(0xFF12100C)
+    val PrimaryWash = Color(0xFF251F14)
+
+    // Warm Cream Parchment contrast surfaces
+    val Cream = Color(0xFFF3ECE0)
+    val CreamSurface = Color(0xFFECE2D2)
+    val CreamBorder = Color(0xFFD5C8B2)
+    val CreamInk = Color(0xFF181510)
+    val CreamMuted = Color(0xFF6B6151)
+    val CreamGold = Color(0xFFA98242)
+
+    val Accent = Color(0xFF24342C)
+    val AccentForeground = Color(0xFFD4E6D9)
+    val Destructive = Color(0xFFCF6458)
     val DestructiveForeground = Color(0xFFFFF8ED)
-    val Border = Color(0xFF34312A)
-    val InputBorder = Color(0xFF4A4438)
+    val Border = Color(0xFF2E2A22)
+    val InputBorder = Color(0xFF453E31)
     val Watermark = Color(0xFF181612)
 
-    // Plumbing service overlay colors (matching plan-viewer.tsx)
-    val Sewer = Color(0xFFEF4444)
-    val Stormwater = Color(0xFF10B981)
-    val Water = Color(0xFF3B82F6)
-    val Gas = Color(0xFFEAB308)
-    val Emerald = Color(0xFF34D399)
-    val Amber = Color(0xFFF59E0B)
+    // Pipework drawing & trace overlay colors
+    val ColdWater = Color(0xFF4D9CF5)
+    val HotWater = Color(0xFFEB5757)
+    val Gas = Color(0xFFE8B44C)
+    val Sewer = Color(0xFF4AC28B)
+    val Vent = Color(0xFF9B82E8)
+    val Stormwater = Color(0xFF34C1A8)
+    val Rainwater = Color(0xFF3FA6D6)
+    val Water = ColdWater
+    val Emerald = Color(0xFF4AC28B)
+    val Amber = Color(0xFFE0A44B)
 }
+
+val CormorantGaramond = FontFamily(
+    Font(R.font.cormorant_garamond, FontWeight.Normal, FontStyle.Normal),
+    Font(R.font.cormorant_garamond, FontWeight.Medium, FontStyle.Normal),
+    Font(R.font.cormorant_garamond, FontWeight.SemiBold, FontStyle.Normal),
+    Font(R.font.cormorant_garamond, FontWeight.Bold, FontStyle.Normal)
+)
 
 val PlusJakartaSans = FontFamily(
     Font(R.font.plus_jakarta_sans, FontWeight.Normal),
@@ -81,30 +105,44 @@ private val FieldDarkColorScheme = darkColorScheme(
 )
 
 val TradieTypography = Typography(
-    displaySmall = TextStyle(
-        fontFamily = PlusJakartaSans,
-        fontWeight = FontWeight.ExtraBold,
-        fontSize = 30.sp,
-        lineHeight = 36.sp,
+    displayLarge = TextStyle(
+        fontFamily = CormorantGaramond,
+        fontWeight = FontWeight.Normal,
+        fontSize = 56.sp,
+        lineHeight = 56.sp,
+        letterSpacing = (-1.2).sp
+    ),
+    displayMedium = TextStyle(
+        fontFamily = CormorantGaramond,
+        fontWeight = FontWeight.Normal,
+        fontSize = 42.sp,
+        lineHeight = 44.sp,
         letterSpacing = (-0.8).sp
+    ),
+    displaySmall = TextStyle(
+        fontFamily = CormorantGaramond,
+        fontWeight = FontWeight.Medium,
+        fontSize = 34.sp,
+        lineHeight = 38.sp,
+        letterSpacing = (-0.5).sp
     ),
     headlineMedium = TextStyle(
         fontFamily = PlusJakartaSans,
         fontWeight = FontWeight.Bold,
-        fontSize = 24.sp,
-        lineHeight = 30.sp,
-        letterSpacing = (-0.4).sp
+        fontSize = 22.sp,
+        lineHeight = 28.sp,
+        letterSpacing = (-0.3).sp
     ),
     titleLarge = TextStyle(
         fontFamily = PlusJakartaSans,
         fontWeight = FontWeight.Bold,
-        fontSize = 19.sp,
-        lineHeight = 25.sp,
+        fontSize = 18.sp,
+        lineHeight = 24.sp,
         letterSpacing = (-0.2).sp
     ),
     titleMedium = TextStyle(
         fontFamily = PlusJakartaSans,
-        fontWeight = FontWeight.Bold,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 16.sp,
         lineHeight = 22.sp
     ),
@@ -134,24 +172,24 @@ val TradieTypography = Typography(
     ),
     labelLarge = TextStyle(
         fontFamily = PlusJakartaSans,
-        fontWeight = FontWeight.Bold,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 13.sp,
         lineHeight = 18.sp,
-        letterSpacing = 0.4.sp
+        letterSpacing = 0.2.sp
     ),
     labelMedium = TextStyle(
         fontFamily = PlusJakartaSans,
-        fontWeight = FontWeight.Bold,
+        fontWeight = FontWeight.SemiBold,
         fontSize = 11.sp,
         lineHeight = 14.sp,
         letterSpacing = 0.8.sp
     ),
     labelSmall = TextStyle(
         fontFamily = PlusJakartaSans,
-        fontWeight = FontWeight.ExtraBold,
+        fontWeight = FontWeight.Bold,
         fontSize = 10.sp,
         lineHeight = 12.sp,
-        letterSpacing = 1.0.sp
+        letterSpacing = 1.1.sp
     )
 )
 
@@ -159,7 +197,7 @@ val TradieShapes = Shapes(
     small = RoundedCornerShape(8.dp),
     medium = RoundedCornerShape(12.dp),
     large = RoundedCornerShape(16.dp),
-    extraLarge = RoundedCornerShape(20.dp)
+    extraLarge = RoundedCornerShape(22.dp)
 )
 
 @Composable

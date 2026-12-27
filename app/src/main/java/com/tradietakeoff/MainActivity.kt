@@ -15,8 +15,12 @@ import com.tradietakeoff.ui.planviewer.PlanViewerScreen
 import com.tradietakeoff.ui.planviewer.PlanViewerViewModel
 import com.tradietakeoff.ui.project.ProjectDetailScreen
 import com.tradietakeoff.ui.project.ProjectDetailViewModel
+import com.tradietakeoff.ui.showcase.EditorialHomeScreen
 import com.tradietakeoff.ui.theme.TradieTakeoffTheme
 import kotlinx.serialization.Serializable
+
+@Serializable
+data object EditorialHomeRoute
 
 @Serializable
 data object DashboardRoute
@@ -44,8 +48,23 @@ class MainActivity : ComponentActivity() {
 
                 NavHost(
                     navController = navController,
-                    startDestination = DashboardRoute
+                    startDestination = EditorialHomeRoute
                 ) {
+                    composable<EditorialHomeRoute> {
+                        val vm: DashboardViewModel = viewModel(
+                            factory = DashboardViewModel.Factory(repository)
+                        )
+                        EditorialHomeScreen(
+                            dashboardViewModel = vm,
+                            onOpenAllProjects = {
+                                navController.navigate(DashboardRoute)
+                            },
+                            onOpenProject = { projectId ->
+                                navController.navigate(ProjectDetailRoute(projectId))
+                            }
+                        )
+                    }
+
                     composable<DashboardRoute> {
                         val vm: DashboardViewModel = viewModel(
                             factory = DashboardViewModel.Factory(repository)

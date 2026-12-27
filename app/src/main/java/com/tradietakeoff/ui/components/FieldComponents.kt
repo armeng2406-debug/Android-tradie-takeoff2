@@ -59,42 +59,52 @@ fun serviceColor(service: PlumbingService): Color = when (service) {
 }
 
 @Composable
+fun BrandMonogram(
+    size: androidx.compose.ui.unit.Dp = 30.dp,
+    modifier: Modifier = Modifier
+) {
+    androidx.compose.foundation.Canvas(modifier = modifier.size(size)) {
+        val w = this.size.width
+        val h = this.size.height
+        val stroke = (size.toPx() * 0.09f).coerceAtLeast(1.8.dp.toPx())
+        val gold = TradieColors.Primary
+        // Architectural double-T monogram
+        drawLine(gold, androidx.compose.ui.geometry.Offset(0f, stroke / 2f), androidx.compose.ui.geometry.Offset(w * 0.92f, stroke / 2f), stroke)
+        drawLine(gold, androidx.compose.ui.geometry.Offset(w * 0.30f, stroke / 2f), androidx.compose.ui.geometry.Offset(w * 0.30f, h * 0.95f), stroke)
+        drawLine(gold, androidx.compose.ui.geometry.Offset(w * 0.54f, h * 0.32f), androidx.compose.ui.geometry.Offset(w * 0.92f, h * 0.32f), stroke * 0.85f)
+        drawLine(gold, androidx.compose.ui.geometry.Offset(w * 0.54f, h * 0.32f), androidx.compose.ui.geometry.Offset(w * 0.54f, h * 0.78f), stroke * 0.85f)
+        drawLine(gold, androidx.compose.ui.geometry.Offset(w * 0.08f, h * 0.32f), androidx.compose.ui.geometry.Offset(w * 0.08f, h * 0.56f), stroke * 0.7f)
+    }
+}
+
+@Composable
 fun LogoMark(modifier: Modifier = Modifier) {
     Row(
         modifier = modifier,
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        Box(
-            modifier = Modifier
-                .size(34.dp)
-                .clip(RoundedCornerShape(9.dp))
-                .background(TradieColors.Primary),
-            contentAlignment = Alignment.Center
-        ) {
-            Icon(
-                imageVector = Icons.Rounded.Architecture,
-                contentDescription = "Tradie Takeoff logo",
-                tint = TradieColors.PrimaryForeground,
-                modifier = Modifier.size(20.dp)
+        BrandMonogram(size = 30.dp)
+        Column(verticalArrangement = Arrangement.spacedBy(0.dp)) {
+            Text(
+                text = "TRADIE",
+                style = MaterialTheme.typography.labelMedium.copy(
+                    fontWeight = FontWeight.Medium,
+                    letterSpacing = 2.2.sp,
+                    lineHeight = 13.sp
+                ),
+                color = TradieColors.Foreground
+            )
+            Text(
+                text = "TAKEOFF",
+                style = MaterialTheme.typography.labelMedium.copy(
+                    fontWeight = FontWeight.Medium,
+                    letterSpacing = 2.2.sp,
+                    lineHeight = 13.sp
+                ),
+                color = TradieColors.Primary
             )
         }
-        Text(
-            text = "TRADIE ",
-            style = MaterialTheme.typography.titleSmall.copy(
-                fontWeight = FontWeight.ExtraBold,
-                letterSpacing = 1.2.sp
-            ),
-            color = MaterialTheme.colorScheme.onBackground
-        )
-        Text(
-            text = "TAKEOFF",
-            style = MaterialTheme.typography.titleSmall.copy(
-                fontWeight = FontWeight.ExtraBold,
-                letterSpacing = 1.2.sp
-            ),
-            color = TradieColors.Primary
-        )
     }
 }
 
