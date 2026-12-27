@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Tradie Takeoff</string>
+    <string name="app_tagline">Field-ready estimating &amp; takeoff tool.</string>
+    <string name="field_dashboard_kicker">FIELD DASHBOARD</string>
+    <string name="offline_ready_badge">LOCAL DESK</string>
+    <string name="new_project">New Project</string>
+    <string name="back">Back</string>
+    <string name="save_details">Save Details</string>
+    <string name="save_measurements">Save Measurements</string>
+    <string name="generate_takeoff">Generate Takeoff</string>
+    <string name="calibrate_scale">Calibrate Scale</string>
+    <string name="trace_run">Trace Run</string>
+    <string name="review_findings">Findings</string>
+    <string name="upload_plan">Upload Plan</string>
+    <string name="analyse_plan">Analyse</string>
+</resources>
