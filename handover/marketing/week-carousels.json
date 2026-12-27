@@ -1,0 +1,136 @@
+{
+  "status": "prepared_not_published",
+  "format": "1080x1350 PNG and editable SVG",
+  "cards": [
+    {
+      "id": "car05-01",
+      "heading": [
+        "The plan is only",
+        "the starting point."
+      ],
+      "body": [
+        "Then come the quantities,",
+        "materials and checks."
+      ],
+      "kicker": "THE WORK BEFORE THE WORK",
+      "alt_text": "The plan is only. the starting point.. Then come the quantities,. materials and checks.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car05-02",
+      "heading": [
+        "Start with",
+        "the right plan."
+      ],
+      "body": [
+        "Confirm the drawing revision",
+        "and the scope of the job."
+      ],
+      "kicker": "01 / THE DRAWING",
+      "alt_text": "Start with. the right plan.. Confirm the drawing revision. and the scope of the job.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car05-03",
+      "heading": [
+        "Check the",
+        "inputs first."
+      ],
+      "body": [
+        "Dimensions. Units. Scale.",
+        "Know what the numbers mean."
+      ],
+      "kicker": "02 / THE INFORMATION",
+      "alt_text": "Check the. inputs first.. Dimensions. Units. Scale.. Know what the numbers mean.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car05-04",
+      "heading": [
+        "Keep quantities",
+        "with the plan."
+      ],
+      "body": [
+        "A number needs context.",
+        "Keep the source easy to review."
+      ],
+      "kicker": "03 / THE REVIEW",
+      "alt_text": "Keep quantities. with the plan.. A number needs context.. Keep the source easy to review.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car05-05",
+      "heading": [
+        "From plans",
+        "to materials."
+      ],
+      "body": [
+        "A connected workflow we are building.",
+        "Planned features. In development."
+      ],
+      "kicker": "FOLLOW THE BUILD",
+      "alt_text": "From plans. to materials.. A connected workflow we are building.. Planned features. In development.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car08-01",
+      "heading": [
+        "Your review",
+        "comes first."
+      ],
+      "body": [
+        "Before the request,",
+        "check the job."
+      ],
+      "kicker": "PLANNED WORKFLOW",
+      "alt_text": "Your review. comes first.. Before the request,. check the job.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car08-02",
+      "heading": [
+        "Check the",
+        "layout."
+      ],
+      "body": [
+        "Review the proposed route",
+        "and the information behind it."
+      ],
+      "kicker": "01 / YOUR PLAN",
+      "alt_text": "Check the. layout.. Review the proposed route. and the information behind it.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car08-03",
+      "heading": [
+        "Check the",
+        "quantities."
+      ],
+      "body": [
+        "Review materials and allowances.",
+        "Keep sample prices clearly labelled."
+      ],
+      "kicker": "02 / YOUR MATERIALS",
+      "alt_text": "Check the. quantities.. Review materials and allowances.. Keep sample prices clearly labelled.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car08-04",
+      "heading": [
+        "A request is",
+        "not confirmation."
+      ],
+      "body": [
+        "Supplier acceptance and delivery",
+        "still need confirmation."
+      ],
+      "kicker": "03 / THE NEXT STEP",
+      "alt_text": "A request is. not confirmation.. Supplier acceptance and delivery. still need confirmation.. Tradie Takeoff. In development. Follow the build."
+    },
+    {
+      "id": "car08-05",
+      "heading": [
+        "Your trade.",
+        "Your review."
+      ],
+      "body": [
+        "The workflow we are building.",
+        "Planned features. In development."
+      ],
+      "kicker": "FOLLOW THE BUILD",
+      "alt_text": "Your trade.. Your review.. The workflow we are building.. Planned features. In development.. Tradie Takeoff. In development. Follow the build."
+    }
+  ]
+}
